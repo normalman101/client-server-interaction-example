@@ -26,7 +26,6 @@ class Program
         catch (Exception e)
         {
             Console.WriteLine(e);
-            throw;
         }
     }
 }
